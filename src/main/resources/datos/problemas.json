@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PR-03",
+    "titulo": "Impresión duplicada de etiquetas",
+    "causaRaiz": "Error en plantilla ZPL",
+    "estado": "En validación"
+  },
+  {
+    "id": "PR-05",
+    "titulo": "Lector RF no sincroniza con ERP",
+    "causaRaiz": "Firmware desactualizado",
+    "estado": "En implementación"
+  },
+  {
+    "id": "PR-07",
+    "titulo": "Caídas de Wi-Fi en almacén 2",
+    "causaRaiz": "Cobertura de antenas insuficiente",
+    "estado": "En análisis"
+  },
+  {
+    "id": "PR-09",
+    "titulo": "Saturación del ERP en cierre de mes",
+    "causaRaiz": "Servidores locales al 96 % de CPU y RAM",
+    "estado": "En análisis"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "KB-001",
+    "titulo": "Reconectar un lector de código de barras (terminal RF)",
+    "servicioId": "wifi",
+    "sintoma": "Terminal RF sin conexión o sin sincronizar",
+    "solucion": "Reiniciar el terminal, verificar la red Wi-Fi industrial y volver a asociarlo a la antena del andén."
+  },
+  {
+    "id": "KB-002",
+    "titulo": "Antena Wi-Fi del almacén sin señal",
+    "servicioId": "wifi",
+    "sintoma": "Caída de cobertura en el almacén",
+    "solucion": "Reiniciar la antena, revisar el canal y la alimentación PoE del switch."
+  },
+  {
+    "id": "KB-003",
+    "titulo": "Etiquetas duplicadas en impresora térmica",
+    "servicioId": "etiq",
+    "sintoma": "Impresión duplicada de etiquetas",
+    "solucion": "Corregir la plantilla ZPL y reiniciar el spooler de impresión."
+  },
+  {
+    "id": "KB-004",
+    "titulo": "ERP lento o colgado en cierre de mes",
+    "servicioId": "erp",
+    "sintoma": "Lentitud del ERP con CPU al 96 %",
+    "solucion": "Liberar memoria, reiniciar el servicio de aplicación y reprogramar los procesos batch."
+  },
+  {
+    "id": "KB-005",
+    "titulo": "Revertir una actualización de facturación fallida",
+    "servicioId": "fact",
+    "sintoma": "Paradas tras actualizar la base de facturación",
+    "solucion": "Aplicar el plan de reversa y validar la emisión de un comprobante de prueba."
+  }
+]

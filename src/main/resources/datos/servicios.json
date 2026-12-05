@@ -1,0 +1,42 @@
+[
+  {
+    "id": "erp",
+    "nombre": "ERP Logístico y Despacho (RF)",
+    "descripcion": "Registro de paletas, trazabilidad de lotes y guías de remisión en almacén Ate",
+    "horario": "24x7 (turnos de planta)",
+    "criticidad": "P1",
+    "slaMin": 15
+  },
+  {
+    "id": "fact",
+    "nombre": "Facturación Electrónica",
+    "descripcion": "Emisión y validación de comprobantes electrónicos ante SUNAT",
+    "horario": "Lunes a sábado 06:00–22:00",
+    "criticidad": "P1",
+    "slaMin": 15
+  },
+  {
+    "id": "etiq",
+    "nombre": "Impresión Térmica de Etiquetas",
+    "descripcion": "Etiquetado de código de barras en líneas de envasado",
+    "horario": "24x7 (turnos de planta)",
+    "criticidad": "P2",
+    "slaMin": 60
+  },
+  {
+    "id": "wifi",
+    "nombre": "Red Wi-Fi Industrial y Terminales RF",
+    "descripcion": "Conectividad inalámbrica de almacenes y lectoras portátiles",
+    "horario": "24x7 (turnos de planta)",
+    "criticidad": "P2",
+    "slaMin": 120
+  },
+  {
+    "id": "ofi",
+    "nombre": "Soporte Ofimático, Accesos y Correo",
+    "descripcion": "Alta/baja de usuarios, correo corporativo y estaciones administrativas",
+    "horario": "Lunes a viernes 08:00–18:00",
+    "criticidad": "P3",
+    "slaMin": 240
+  }
+]

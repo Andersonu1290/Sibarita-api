@@ -1,0 +1,8 @@
+Copia el CONTENIDO de esta carpeta sobre tu sibarita-api (reemplaza ConfigWeb.java, AdminController.java y .gitignore).
+Archivos nuevos: Dockerfile, .dockerignore, application-prod.properties, prod.env.example.
+
+Probar la imagen en tu PC:
+  docker build -t sibarita-api .
+  copy prod.env.example prod.env     (y edita prod.env con tu contraseña real)
+  docker run --rm -p 8080:8080 --env-file prod.env sibarita-api
+  -> http://localhost:8080/api/servicios
