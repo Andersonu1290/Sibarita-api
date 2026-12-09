@@ -6,3 +6,13 @@ Probar la imagen en tu PC:
   copy prod.env.example prod.env     (y edita prod.env con tu contraseña real)
   docker run --rm -p 8080:8080 --env-file prod.env sibarita-api
   -> http://localhost:8080/api/servicios
+
+Keep-alive opcional para Render:
+  - Agrega KEEP_ALIVE_ENABLED=true en las variables de entorno de Render para activar pings.
+  - Usa KEEP_ALIVE_ENABLED=false (o elimina la variable) para desactivarlos.
+  - Render debe proporcionar RENDER_EXTERNAL_URL; la aplicación consulta
+    https://<tu-servicio>.onrender.com/api/servicios cada 10 minutos.
+  - Cambiar una variable de entorno en Render requiere desplegar/reiniciar el servicio.
+
+Esto evita el apagado por inactividad mientras la instancia esté ejecutándose, pero no evita
+que Render suspenda el servicio al agotarse las horas gratuitas ni los reinicios de plataforma.
